@@ -1,8 +1,7 @@
-import { defineConfig } from 'vite';
-import react from '@vitejs/plugin-react';
+import { defineConfig } from "vite";
+import react from "@vitejs/plugin-react";
 
 export default defineConfig({
   plugins: [react()],
-  // Relative asset paths work for both username.github.io and project pages.
-  base: './',
+  base: "/Bilingual-Interactive-Dashboard-/",
 });
